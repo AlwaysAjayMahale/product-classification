@@ -1,0 +1,37 @@
+{"label": "BRAND", "pattern": "Nike"}
+{"label": "BRAND", "pattern": "Adidas"}
+{"label": "BRAND", "pattern": "Apple"}
+{"label": "BRAND", "pattern": "Samsung"}
+{"label": "BRAND", "pattern": "Dell"}
+{"label": "BRAND", "pattern": "HP"}
+{"label": "BRAND", "pattern": "Sony"}
+{"label": "BRAND", "pattern": "Puma"}
+{"label": "BRAND", "pattern": "Philips"}
+{"label": "BRAND", "pattern": "IKEA"}
+{"label": "COLOR", "pattern": "black"}
+{"label": "COLOR", "pattern": "white"}
+{"label": "COLOR", "pattern": "blue"}
+{"label": "COLOR", "pattern": "red"}
+{"label": "COLOR", "pattern": "green"}
+{"label": "COLOR", "pattern": "silver"}
+{"label": "COLOR", "pattern": "gold"}
+{"label": "COLOR", "pattern": "pink"}
+{"label": "COLOR", "pattern": "yellow"}
+{"label": "COLOR", "pattern": "purple"}
+{"label": "MATERIAL", "pattern": "cotton"}
+{"label": "MATERIAL", "pattern": "leather"}
+{"label": "MATERIAL", "pattern": "stainless steel"}
+{"label": "MATERIAL", "pattern": "polyester"}
+{"label": "MATERIAL", "pattern": "wool"}
+{"label": "MATERIAL", "pattern": "silk"}
+{"label": "MATERIAL", "pattern": "plastic"}
+{"label": "MATERIAL", "pattern": "metal"}
+{"label": "CATEGORY", "pattern": "running shoes"}
+{"label": "CATEGORY", "pattern": "sneakers"}
+{"label": "CATEGORY", "pattern": "smartphone"}
+{"label": "CATEGORY", "pattern": "laptop"}
+{"label": "CATEGORY", "pattern": "t-shirt"}
+{"label": "CATEGORY", "pattern": "frying pan"}
+{"label": "CATEGORY", "pattern": "water bottle"}
+{"label": "CATEGORY", "pattern": "headphones"}
+{"label": "CATEGORY", "pattern": "bluetooth headphones"}

@@ -1,0 +1,6 @@
+{"text": "Nike running shoes for men, size 9, red color with breathable mesh.", "entities": [{"text": "Nike", "label": "BRAND"}, {"text": "running shoes", "label": "CATEGORY"}, {"text": "9", "label": "SIZE"}, {"text": "red", "label": "COLOR"}]}
+{"text": "Apple iPhone 14 Pro 256GB - silver smartphone with A16 chip.", "entities": [{"text": "Apple", "label": "BRAND"}, {"text": "silver", "label": "COLOR"}, {"text": "smartphone", "label": "CATEGORY"}]}
+{"text": "Men's blue cotton t-shirt (L) by Adidas.", "entities": [{"text": "blue", "label": "COLOR"}, {"text": "cotton", "label": "MATERIAL"}, {"text": "t-shirt", "label": "CATEGORY"}, {"text": "L", "label": "SIZE"}, {"text": "Adidas", "label": "BRAND"}]}
+{"text": "Dell Inspiron laptop 16GB RAM, 512GB SSD, black color.", "entities": [{"text": "Dell", "label": "BRAND"}, {"text": "laptop", "label": "CATEGORY"}, {"text": "black", "label": "COLOR"}]}
+{"text": "Stainless steel water bottle 1L - green, leak-proof.", "entities": [{"text": "Stainless steel", "label": "MATERIAL"}, {"text": "water bottle", "label": "CATEGORY"}, {"text": "green", "label": "COLOR"}]}
+{"text": "Sony Bluetooth headphones, over-ear, gold finish.", "entities": [{"text": "Sony", "label": "BRAND"}, {"text": "Bluetooth headphones", "label": "CATEGORY"}, {"text": "gold", "label": "COLOR"}]}
